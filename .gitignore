@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Django
+backend/db.sqlite3
+
+# React/Vite
+frontend/node_modules/
+frontend/dist/
+
+# Environment Variables
+.env
+.env.local
